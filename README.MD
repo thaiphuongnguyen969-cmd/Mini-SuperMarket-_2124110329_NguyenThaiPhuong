@@ -56,3 +56,4 @@ Solution gồm hai project .NET 8:
 - `MiniSupermarket.WinForms/FormCategoryManagement.cs`, `FormCustomerManagement.cs`: giao diện CRUD.
 
 > Dữ liệu hiện vẫn lưu In-Memory và mất khi API khởi động lại. Không dùng tài khoản demo hoặc khóa phát triển cho hệ thống thật.
+Nguyễn Thái Pnương-2124110329
